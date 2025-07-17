@@ -9,7 +9,7 @@ $('.odio-slide').slick({
             breakpoint: 1199,
             settings: {
                 slidesToShow: 3,
-                slidesToScroll: 3,
+                slidesToScroll: 1,
                 infinite: true,
                 dots: true
             }
@@ -18,11 +18,11 @@ $('.odio-slide').slick({
             breakpoint: 991,
             settings: {
                 slidesToShow: 2,
-                slidesToScroll: 2
+                slidesToScroll: 1
             }
         },
         {
-            breakpoint: 575,
+            breakpoint: 767,
             settings: {
                 slidesToShow: 1,
                 slidesToScroll: 1
@@ -73,15 +73,15 @@ $('.main-circuler-slider').slick({
 $('.Customers-slider').slick({
   dots: true,
   infinite: true,
-  speed: 300,
+  speed: 900,
   slidesToShow: 4,
   slidesToScroll: 4,
   responsive: [
     {
       breakpoint: 1199,
       settings: {
-        slidesToShow: 3,
-        slidesToScroll: 3,
+        slidesToShow: 2,
+        slidesToScroll: 2,
         infinite: true,
         dots: true
       }
